@@ -6,3 +6,8 @@ Characters have functions that belong to them (such as when calling an Ability).
 `AID_[#]():
 #Comment
 code...`
+
+Where AID_[#] responds to the Ability ID. This can be checked at the table.
+
+## Changing AIDs ##
+Once set AIDs are not changed. If the ability is deleted, the AID remains free and unused. A new AID is created instead.
